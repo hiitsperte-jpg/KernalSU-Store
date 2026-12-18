@@ -1,0 +1,6 @@
+{
+  "name": "KSU Store",
+  "description": "Native KernelSU and KernelSU Next module marketplace with serverless GitHub repositories, compatibility detection, and SHA-256 download verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

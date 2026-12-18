@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">KSU Store</string>
+    <string name="app_tagline">Root customisation, made simple.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_installed">Installed</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Actions -->
+    <string name="action_add_repo">Add Repository</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_refresh_all">Refresh All</string>
+    <string name="action_download">Download ZIP</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_open_manager">Open with Manager</string>
+    <string name="action_share">Share ZIP</string>
+    <string name="action_copy_sha">Copy SHA-256</string>
+    <string name="action_open_github">View Source</string>
+    <string name="action_mark_installed">Track as Installed</string>
+    <string name="action_untrack">Remove Tracking</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+    <string name="action_search">Search modules</string>
+
+    <!-- Empty & status messages -->
+    <string name="empty_repos_title">No Repositories Added</string>
+    <string name="empty_repos_body">KSU Store is serverless and never bundles fake modules. Add an HTTPS GitHub raw JSON repository URL to start browsing real KernelSU and KernelSU Next modules.</string>
+    <string name="empty_downloads_title">No Downloads Yet</string>
+    <string name="empty_downloads_body">Downloaded module ZIPs will appear here with file size, ZIP integrity checks, and SHA-256 verification status.</string>
+    <string name="empty_installed_title">No Tracked Modules</string>
+    <string name="empty_installed_body">Without root API integration, KSU Store cannot directly read installed KernelSU modules. You can manually track modules you choose to flash inside your manager.</string>
+    <string name="empty_search_title">No Matching Modules</string>
+    <string name="empty_search_body">Try a different keyword, clear category filters, or refresh your connected repositories.</string>
+
+    <!-- Safety & honesty notices -->
+    <string name="notice_no_auto_flash">KSU Store never silently installs, flashes, or executes downloaded scripts.</string>
+    <string name="notice_manual_tracking">Manually tracked — KSU Store cannot directly verify installed module state without a supported manager API.</string>
+    <string name="notice_https_only">HTTPS is enforced by default to protect repository manifests and downloads.</string>
+    <string name="download_channel_name">Module Downloads</string>
+    <string name="download_channel_desc">Notifications for module ZIP download completion and verification status.</string>
+</resources>

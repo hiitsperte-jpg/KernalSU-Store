@@ -1,0 +1,37 @@
+{
+  "name": "Example KSU Repository",
+  "owner": "Example Developer",
+  "description": "Documented example repository manifest for KSU Store (not a real release feed).",
+  "modules": [
+    {
+      "id": "example-module",
+      "name": "Example Module",
+      "developer": "Example Developer",
+      "description": "An example module manifest entry demonstrating all supported KSU Store fields.",
+      "version": "1.0.0",
+      "category": "SystemUI customisation",
+      "download": "https://example.com/example-module-1.0.0.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "github": "https://github.com/example/example-module",
+      "icon": "https://example.com/icon.png",
+      "screenshots": [
+        "https://example.com/screenshot-1.png"
+      ],
+      "android": "Android 14+",
+      "min_sdk": 34,
+      "architectures": ["arm64-v8a"],
+      "kernelsu": true,
+      "kernelsu_next": true,
+      "changelog": "Initial release",
+      "dependencies": [],
+      "install_instructions": "Download the ZIP, verify its SHA-256 checksum, then flash manually inside KernelSU or KernelSU Next Manager and reboot.",
+      "removal_instructions": "Disable or remove the module inside KernelSU or KernelSU Next Manager, then reboot.",
+      "license": "MIT",
+      "size": 1048576,
+      "updated_at": "2026-12-01T12:00:00Z",
+      "featured": true,
+      "popular": false,
+      "recommended": true
+    }
+  ]
+}

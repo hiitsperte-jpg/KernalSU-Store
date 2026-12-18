@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KSU Store — Serverless Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-badge" aria-hidden="true">K</div>
+      <div>
+        <h1>KSU Store</h1>
+        <p class="tagline">Root customisation, made simple.</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" class="btn btn-tonal" type="button" aria-label="Toggle theme">Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card add-repo-card">
+      <h2>Connect a Serverless Repository</h2>
+      <p class="muted">
+        Fetch GitHub raw JSON manifests directly in your browser. No backend, database, or tracking.
+        Note: third-party hosts must send permissive CORS headers for browser fetches.
+      </p>
+      <form id="addRepoForm" class="repo-form">
+        <input
+          id="repoUrlInput"
+          type="url"
+          placeholder="https://raw.githubusercontent.com/user/repo/main/repo.json"
+          required
+        />
+        <button class="btn btn-primary" type="submit">Add &amp; Fetch</button>
+      </form>
+      <div id="statusBanner" class="status-banner hidden" role="status"></div>
+      <div id="repoList" class="repo-list"></div>
+    </section>
+
+    <section class="controls-bar">
+      <input id="searchInput" type="search" placeholder="Search modules, developers, repositories…" />
+      <select id="categorySelect" aria-label="Filter by category">
+        <option value="">All Categories</option>
+        <option value="SystemUI customisation">SystemUI customisation</option>
+        <option value="Boot animations">Boot animations</option>
+        <option value="Performance">Performance</option>
+        <option value="Battery optimisation">Battery optimisation</option>
+        <option value="Audio enhancements">Audio enhancements</option>
+        <option value="Fonts and emojis">Fonts and emojis</option>
+        <option value="Status bar">Status bar</option>
+        <option value="Quick Settings">Quick Settings</option>
+        <option value="Lockscreen">Lockscreen</option>
+        <option value="Pixel UI">Pixel UI</option>
+        <option value="iOS UI">iOS UI</option>
+        <option value="Samsung One UI">Samsung One UI</option>
+        <option value="Privacy and security">Privacy and security</option>
+        <option value="Developer tools">Developer tools</option>
+      </select>
+    </section>
+
+    <section id="modulesGrid" class="modules-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      KSU Store Companion · Serverless static web app. Never flashes or executes scripts.
+      Verify SHA-256 checksums before installing modules via KernelSU / KernelSU Next Manager.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
